@@ -1,0 +1,15 @@
+flask
+requests
+pymupdf
+python-docx
+faiss-cpu
+sentence-transformers
+torch
+langchain
+langchain-groq
+python-dotenv
+langchain-community
+sentence-transformers
+faiss-cpu
+gunicorn
+asgiref
